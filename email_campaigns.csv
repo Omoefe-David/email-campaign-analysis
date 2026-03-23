@@ -1,0 +1,21 @@
+campaign_id,campaign_name,send_date,emails_sent,emails_opened,links_clicked,unsubscribes,bounces,segment
+C001,Welcome Series,2024-01-05,5000,2100,850,45,120,New Subscribers
+C002,Product Launch,2024-01-15,8500,3200,1100,82,200,All Subscribers
+C003,Weekly Newsletter,2024-01-22,6200,1800,420,38,150,Engaged Users
+C004,Promo - 20% Off,2024-02-01,9000,4100,2200,110,180,All Subscribers
+C005,Welcome Series,2024-02-08,4800,2050,780,40,100,New Subscribers
+C006,Product Update,2024-02-14,7200,2800,950,65,160,All Subscribers
+C007,Weekly Newsletter,2024-02-22,6500,1950,480,42,140,Engaged Users
+C008,Promo - Free Ship,2024-03-01,9500,4800,2800,125,190,All Subscribers
+C009,Re-engagement,2024-03-10,3200,680,180,28,95,Inactive Users
+C010,Product Launch,2024-03-18,8800,3500,1300,90,210,All Subscribers
+C011,Weekly Newsletter,2024-03-25,6800,2100,520,45,155,Engaged Users
+C012,Promo - BOGO,2024-04-02,9200,4600,2600,118,185,All Subscribers
+C013,Welcome Series,2024-04-10,5200,2200,890,48,110,New Subscribers
+C014,Re-engagement,2024-04-18,3500,720,200,30,88,Inactive Users
+C015,Weekly Newsletter,2024-04-25,7000,2300,580,50,160,Engaged Users
+C016,Promo - Flash Sale,2024-05-02,10000,5200,3100,140,200,All Subscribers
+C017,Product Update,2024-05-10,7500,2900,980,70,165,All Subscribers
+C018,Welcome Series,2024-05-18,5500,2350,920,52,115,New Subscribers
+C019,Re-engagement,2024-05-24,3800,750,210,32,92,Inactive Users
+C020,Weekly Newsletter,2024-05-30,7200,2500,620,55,170,Engaged Users
